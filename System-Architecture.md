@@ -1,0 +1,1 @@
+![BMS Architecture Diagram (1)](https://github.com/bimnett/BunnyMonitoringSystem/assets/48647978/dc297558-14fb-4f13-8314-2608c33ec8b4)
