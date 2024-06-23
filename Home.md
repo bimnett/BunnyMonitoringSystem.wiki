@@ -21,9 +21,10 @@ The Bunny Monitoring System is designed with bunny owners and caretakers in mind
 
 **Data Logging and Trend Analysis**: Records historical data to help identify patterns and make informed decisions about bunny care.
 
+**Feeding and Watering Log**: Allows users to input and track the last time they fed and refilled the bunny's water, ensuring that the bunny is consistently and regularly cared for.
+
 **User-Friendly Web Interface**: The web application offers a simple and intuitive interface for monitoring and analyzing data, accessible to users of all technical backgrounds.
 
-**Custom Alerts**: Set up personalized alerts to receive notifications when environmental conditions fall outside the desired range, ensuring timely interventions.
+**Custom Alerts and Reminders**: Set up personalized alerts to receive notifications when environmental conditions fall outside the desired range. Additionally, users can set reminders for feeding and refilling the bunny's water to ensure timely care and maintenance.
 
 **Peace of Mind**: Provides bunny owners with confidence that they are providing the best possible care, with the ability to monitor conditions remotely.
-
