@@ -5,3 +5,7 @@ FR1: The system shall continuously detect and display the temperature of the bun
 FR2: The system shall continuously detect and display the humidity of the bunny enclosure.
 
 FR3: The system shall save the history of the temperature and humidity levels for the previous 90 days.
+
+FR4: The system shall allow a user to enter when they they refill the bunny's food and/or water.
+
+FR5: The system shall save the history of when the food and water has been refilled for the previous 90 days.
